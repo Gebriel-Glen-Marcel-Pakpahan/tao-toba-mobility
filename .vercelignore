@@ -1,0 +1,10 @@
+.env
+.env.*
+.neon
+storage
+docs
+tests
+*.md
+/LOGO.jpeg
+/ui_concept_*.jpg
+*.log

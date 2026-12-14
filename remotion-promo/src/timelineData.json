@@ -1,0 +1,202 @@
+{
+  "fps": 30,
+  "durationInFrames": 7200,
+  "chapters": [
+    {
+      "id": "ch1_intro",
+      "startFrame": 0,
+      "durationInFrames": 600
+    },
+    {
+      "id": "ch2_catalog",
+      "startFrame": 600,
+      "durationInFrames": 1185
+    },
+    {
+      "id": "ch3_booking",
+      "startFrame": 1785,
+      "durationInFrames": 1200
+    },
+    {
+      "id": "ch4_jadwal",
+      "startFrame": 2985,
+      "durationInFrames": 900
+    },
+    {
+      "id": "ch5_qris_voucher",
+      "startFrame": 3885,
+      "durationInFrames": 750
+    },
+    {
+      "id": "ch6_pesanan_syarat",
+      "startFrame": 4635,
+      "durationInFrames": 690
+    },
+    {
+      "id": "ch7_rute_admin",
+      "startFrame": 5325,
+      "durationInFrames": 1065
+    },
+    {
+      "id": "ch8_outro",
+      "startFrame": 6390,
+      "durationInFrames": 810
+    }
+  ],
+  "captions": [
+    {
+      "chapter": "ch1_intro",
+      "speaker": "Gadis",
+      "startSec": 0.45,
+      "endSec": 8.97,
+      "text": "Horas teman-teman! Lagi rencana liburan ke Danau Toba, tapi bingung cari sewa motor atau mobil yang jujur dan gak ribet?"
+    },
+    {
+      "chapter": "ch1_intro",
+      "speaker": "Ardi",
+      "startSec": 9.88,
+      "endSec": 19.09,
+      "text": "Pas banget! Kenalan yuk sama Tao Toba Mobility! Pesannya lewat website aja, harganya jelas dari awal, dan KTP aslimu gak ditahan!"
+    },
+    {
+      "chapter": "ch2_catalog",
+      "speaker": "Gadis",
+      "startSec": 20.45,
+      "endSec": 29.95,
+      "text": "Nah, sekarang kita buka langsung website resminya di tao-toba-mobility.vercel.app. Ini halaman depan buat pilih kendaraan!"
+    },
+    {
+      "chapter": "ch2_catalog",
+      "speaker": "Ardi",
+      "startSec": 30.56,
+      "endSec": 37.59,
+      "text": "Gampang banget pakainya! Kamu tinggal pilih mau naik motor matic seratus ribu per hari, atau mobil keluarga buat tujuh orang!"
+    },
+    {
+      "chapter": "ch2_catalog",
+      "speaker": "Gadis",
+      "startSec": 38.2,
+      "endSec": 49.43,
+      "text": "Lihat nih, kalau pilih mobil keluarga, kamu bisa pilih bawa sendiri atau sekalian pakai sopir lokal. Pilih harinya, total biayanya langsung muncul!"
+    },
+    {
+      "chapter": "ch2_catalog",
+      "speaker": "Ardi",
+      "startSec": 50.04,
+      "endSec": 58.89,
+      "text": "Kalau mau lihat info lengkap motornya—kayak helm, jas hujan, sampai rute yang cocok—tinggal klik tombol Detail. Semuanya jelas banget!"
+    },
+    {
+      "chapter": "ch3_booking",
+      "speaker": "Gadis",
+      "startSec": 59.95,
+      "endSec": 68.95,
+      "text": "Sekarang yuk lihat cara pesannya! Klik Pilih dan Sewa di kendaraan yang kamu suka, nanti langsung muncul formulir pemesanan!"
+    },
+    {
+      "chapter": "ch3_booking",
+      "speaker": "Ardi",
+      "startSec": 69.69,
+      "endSec": 77.75,
+      "text": "Di langkah pertama, kamu tinggal pilih tanggal, jam ambil yang bebas dua puluh empat jam, lalu klik Hitung Total buat lihat rincian harga dan uang jaminannya!"
+    },
+    {
+      "chapter": "ch3_booking",
+      "speaker": "Gadis",
+      "startSec": 78.49,
+      "endSec": 88.88,
+      "text": "Nah ini bagian paling enak: kamu cukup kirim foto KTP dan SIM lewat HP aja, jadi KTP aslimu tetap kamu simpan aman di dompet selama jalan-jalan!"
+    },
+    {
+      "chapter": "ch3_booking",
+      "speaker": "Ardi",
+      "startSec": 89.62,
+      "endSec": 98.76,
+      "text": "Semua kendaraan juga dicek tujuh bagian pentingnya—mulai dari mesin, rem, ban, lampu, sampai helm SNI—jadi aman banget buat jalanan Toba!"
+    },
+    {
+      "chapter": "ch4_jadwal",
+      "speaker": "Gadis",
+      "startSec": 99.95,
+      "endSec": 106.41,
+      "text": "Takut kendaraan yang kamu mau udah dipesan orang lain? Cek aja menu Jadwal ini!"
+    },
+    {
+      "chapter": "ch4_jadwal",
+      "speaker": "Ardi",
+      "startSec": 107.19,
+      "endSec": 116.46,
+      "text": "Di sini kelihatan tanggal mana aja yang masih kosong, mana yang lagi dipakai, dan kapan jadwal servis rutinnya. Jadi kendaraan pasti sehat dan gak tabrakan jadwal!"
+    },
+    {
+      "chapter": "ch4_jadwal",
+      "speaker": "Gadis",
+      "startSec": 117.24,
+      "endSec": 128.71,
+      "text": "Kamu juga bebas pilih enam titik ketemuan yang strategis, mulai dari Pelabuhan Ajibata, Tigaraja, Tomok, Tuktuk, Pangururan, sampai Balige!"
+    },
+    {
+      "chapter": "ch5_qris_voucher",
+      "speaker": "Ardi",
+      "startSec": 129.95,
+      "endSec": 138.97,
+      "text": "Soal bayar juga super praktis! Tinggal scan QRIS pakai GoPay, OVO, DANA, atau m-Banking apapun, nominalnya udah otomatis terisi!"
+    },
+    {
+      "chapter": "ch5_qris_voucher",
+      "speaker": "Gadis",
+      "startSec": 140.71,
+      "endSec": 152.76,
+      "text": "Kamu bisa bayar lunas langsung atau DP setengahnya dulu buat ngunci jadwal. Uang jaminannya pasti balik penuh saat kendaraan kembali aman, lalu E-Voucher QR langsung keluar!"
+    },
+    {
+      "chapter": "ch6_pesanan_syarat",
+      "speaker": "Gadis",
+      "startSec": 154.95,
+      "endSec": 164.55,
+      "text": "Sesudah pesan, kamu bisa cek status pesananmu kapan aja di menu Pesanan Saya, termasuk kalau mau balikin kendaraan dan cek uang jaminanmu!"
+    },
+    {
+      "chapter": "ch6_pesanan_syarat",
+      "speaker": "Ardi",
+      "startSec": 167.17,
+      "endSec": 174.88,
+      "text": "Di menu Syarat Sewa, aturannya juga adil banget: ada waktu toleransi telat gratis satu jam, dan kalau batal dua hari sebelumnya uang bisa balik penuh!"
+    },
+    {
+      "chapter": "ch7_rute_admin",
+      "speaker": "Gadis",
+      "startSec": 177.95,
+      "endSec": 188.29,
+      "text": "Baru pertama kali ke Danau Toba? Buka aja Panduan Rute! Udah ada tiga jalur wisata seru lengkap sama peta Google Maps yang tinggal klik!"
+    },
+    {
+      "chapter": "ch7_rute_admin",
+      "speaker": "Ardi",
+      "startSec": 191.07,
+      "endSec": 196.16,
+      "text": "Ada juga tombol chat WhatsApp Admin dan nomor darurat dua puluh empat jam kalau kamu butuh bantuan di jalan!"
+    },
+    {
+      "chapter": "ch7_rute_admin",
+      "speaker": "Gadis",
+      "startSec": 198.94,
+      "endSec": 210.22,
+      "text": "Selain untuk wisatawan, website ini juga punya halaman khusus buat staf dan pemilik kendaraan untuk mengecek pesanan, kondisi kendaraan, dan laporan keuangan yang rapi!"
+    },
+    {
+      "chapter": "ch8_outro",
+      "speaker": "Ardi",
+      "startSec": 213.45,
+      "endSec": 222.57,
+      "text": "Lengkap banget kan? Mulai dari pilih kendaraan, cek jadwal kosong, KTP asli gak ditahan, bayar QRIS, E-Voucher, sampai peta rute wisata!"
+    },
+    {
+      "chapter": "ch8_outro",
+      "speaker": "Gadis",
+      "startSec": 226.08,
+      "endSec": 236.49,
+      "text": "Yuk cobain sekarang di tao-toba-mobility.vercel.app dan bikin liburanmu di Danau Toba makin seru! Horas, jelajah Toba lebih mudah!"
+    }
+  ]
+}
